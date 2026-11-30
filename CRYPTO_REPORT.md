@@ -1,25 +1,28 @@
-# Wekelijkse cryptoscan — 2026-11-23
+# Wekelijkse cryptoscan — 2026-11-30
 
-*Top 200 op marktkapitalisatie → 169 munten na het uitfilteren van stablecoins en wrapped varianten, 129 met bruikbare koershistorie · weekchart (ma t/m zo) · criteria: slotkoers binnen ±2% van de 200-weeks SMA, RSI(14) < 30 en/of een bullish divergentie.*
+*Top 200 op marktkapitalisatie → 172 munten na het uitfilteren van stablecoins en wrapped varianten, 130 met bruikbare koershistorie · weekchart (ma t/m zo) · criteria: slotkoers binnen ±2% van de 200-weeks SMA, RSI(14) < 30 en/of een bullish divergentie.*
 
-## 9 signalen
+## 12 signalen
 
 | Munt | Naam | Rang | Signaal | Koers | RSI (w) | MA | Afstand | Divergentie |
 |---|---|---:|---|---:|---:|---:|---:|---|
-| **UXLINK** | UXLINK | 186 | RSI<30 | $0.00032 | 7.1 | – | – | – |
-| **BGB** | Bitget Token | 45 | RSI<30 | $1.59 | 22.6 | – | – | – |
-| **WLFI** | World Liberty Financial | 48 | RSI<30 | $0.04235 | 25.4 | – | – | – |
-| **OPEN** | Open Platform | 165 | RSI<30 | $0.0814 | 28.8 | – | – | – |
-| **TRUMP** | OFFICIAL TRUMP | 111 | RSI<30 | $0.8939 | 29.6 | – | – | – |
-| **NEAR** | NEAR Protocol | 25 | 200WMA | $3.06 | 49.5 | 3.05 (200w) | +0.3% | – |
-| **DASH** | Dash | 75 | 200WMA | $35.94 | 44.3 | 35.62 (200w) | +0.9% | – |
-| **TEL** | Telcoin | 125 | Bull.div | $0.001605 | 35.8 | – | – | regulier ↗ RSI 21.8→31.5 (2026-09-10 → 2026-10-29) |
-| **SOSO** | SoSoValue | 176 | Bull.div | $0.2746 | 37.4 | – | – | regulier ↗ RSI 20.8→41.2 (2026-02-19 → 2026-10-15) |
+| **WLFI** | World Liberty Financial | 73 | RSI<30 | $0.01315 | 15.0 | – | – | – |
+| **BGB** | Bitget Token | 44 | RSI<30 | $1.51 | 20.4 | – | – | – |
+| **NEO** | Neo | 141 | RSI<30 | $1.51 | 25.4 | – | – | – |
+| **FUN** | FunFair | 134 | RSI<30 | $0.01152 | 26.9 | – | – | – |
+| **OPEN** | Open Platform | 165 | RSI<30 | $0.07442 | 27.8 | – | – | – |
+| **TRUMP** | OFFICIAL TRUMP | 120 | RSI<30 | $0.7392 | 28.6 | – | – | – |
+| **GAS** | Gas | 191 | RSI<30 | $0.903 | 28.9 | – | – | – |
+| **ASTER** | Aster | 50 | RSI<30 | $0.4715 | 29.0 | – | – | – |
+| **1INCH** | 1inch | 170 | RSI<30 | $0.05386 | 30.0 | 0.273638 (200w) | -80.3% | – |
+| **DASH** | Dash | 70 | 200WMA | $35.22 | 43.8 | 35.5 (200w) | -0.8% | – |
+| **TEL** | Telcoin | 101 | Bull.div | $0.002176 | 47.2 | – | – | regulier ↗ RSI 21.8→31.5 (2026-09-10 → 2026-10-29) |
+| **SOSO** | SoSoValue | 148 | Bull.div | $0.3163 | 46.6 | – | – | regulier ↗ RSI 20.8→41.2 (2026-02-19 → 2026-10-15) |
 
-*Divergentie: bij 2 van deze 9 munten. **regulier ↗** = koers lagere bodem, RSI hógere bodem (verkoopdruk neemt af). **verborgen ↘** = koers hógere bodem, RSI lagere bodem in een stijgende trend. Bij `(100w)` achter de MA is de munt te jong voor een 200-weeks gemiddelde.*
+*Divergentie: bij 2 van deze 12 munten. **regulier ↗** = koers lagere bodem, RSI hógere bodem (verkoopdruk neemt af). **verborgen ↘** = koers hógere bodem, RSI lagere bodem in een stijgende trend. Bij `(100w)` achter de MA is de munt te jong voor een 200-weeks gemiddelde.*
 
-## 40 munten zonder koersdata
+## 42 munten zonder koersdata
 
-Niet verhandeld op Coinbase of Kraken, dus niet te scannen: `DHN`, `MKR`, `MATIC`, `KCS`, `BDX`, `NEXO`, `XDCE`, `BCHSV`, `LUNC`, `BTSE`, `NFT`, `DCR`, `KAIA`, `OZO`, `INST`, `TIBBIR`, `MX`, `TWT`, `THETA`, `MIOTA`, `RLB`, `SHFL`, `NEO`, `YZY`, `XEC`, `BR`, `RAIL`, `B`, `SFP`, `PROM`, `HEX`, `LBT`, `DEXE`, `SLG`, `FTT`, `GAS`, `QRL`, `GEOD`, `HOT`, `XDATA`.
+Niet verhandeld op Coinbase of Kraken, dus niet te scannen: `DHN`, `MATIC`, `KCS`, `BDX`, `NEXO`, `XDCE`, `BCHSV`, `LUNC`, `NFT`, `BTSE`, `DCR`, `KAIA`, `OZO`, `MX`, `THETA`, `TIBBIR`, `MIOTA`, `TWT`, `SHFL`, `YZY`, `XEC`, `B`, `BR`, `RAIL`, `SN51`, `SFP`, `LBT`, `BEAT`, `PROM`, `HEX`, `MWC`, `KNTQ`, `SLG`, `QRL`, `FTT`, `DEXE`, `APEPE`, `GEOD`, `EURI`, `QAI`, `AIAT`, `HOT`.
 
 _Databron: Coinbase Exchange en Kraken. Geen beleggingsadvies._
