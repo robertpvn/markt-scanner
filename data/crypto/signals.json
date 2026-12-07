@@ -1,24 +1,22 @@
 {
- "scan_date_utc": "2026-11-30T20:30:09+00:00",
+ "scan_date_utc": "2026-12-07T20:59:27+00:00",
  "market": "crypto",
  "criteria": {
   "ma": "slotkoers binnen \u00b12% van de 200-weeks SMA (100-weeks bij jonge munten)",
   "rsi": "RSI(14) weekly < 30",
   "divergentie": "koers lagere bodem + RSI hogere bodem (regulier), of koers hogere bodem + RSI lagere bodem in stijgende trend (verborgen)"
  },
- "universe_size": 172,
+ "universe_size": 167,
  "coins_scanned": 130,
  "coins_without_data": [
   "DHN",
-  "MATIC",
-  "KCS",
   "BDX",
+  "KCS",
   "NEXO",
   "XDCE",
   "BCHSV",
   "LUNC",
   "NFT",
-  "BTSE",
   "DCR",
   "KAIA",
   "OZO",
@@ -26,113 +24,144 @@
   "THETA",
   "TIBBIR",
   "MIOTA",
-  "TWT",
-  "SHFL",
-  "YZY",
-  "XEC",
-  "B",
-  "BR",
-  "RAIL",
-  "SN51",
-  "SFP",
-  "LBT",
-  "BEAT",
-  "PROM",
-  "HEX",
-  "MWC",
-  "KNTQ",
-  "SLG",
   "QRL",
-  "FTT",
-  "DEXE",
-  "APEPE",
+  "MWC",
+  "SHFL",
+  "TWT",
+  "XEC",
+  "INST",
+  "LBT",
+  "B",
+  "PROM",
+  "CKB",
+  "SFP",
+  "HEX",
+  "SLG",
+  "BR",
   "GEOD",
+  "APEPE",
   "EURI",
-  "QAI",
   "AIAT",
-  "HOT"
+  "QAI",
+  "ELG",
+  "DEXE",
+  "KNTQ"
  ],
  "sources": {
-  "coinbase": 101,
-  "kraken": 29
+  "coinbase": 102,
+  "kraken": 28
  },
- "signal_count": 12,
- "intraweek_count": 0,
- "divergence_count": 2,
+ "signal_count": 20,
+ "intraweek_count": 1,
+ "divergence_count": 3,
  "warnings": [],
  "signals": [
   {
-   "close": 0.01315,
-   "week_end": "2026-12-06",
-   "weeks_history": 66,
+   "close": 0.00736,
+   "week_end": "2026-12-13",
+   "weeks_history": 67,
    "signals": [
     "RSI<30"
    ],
-   "rsi": 15.0,
+   "rsi": 13.9,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": null,
    "symbol": "WLFI",
    "name": "World Liberty Financial",
-   "rank": 73,
+   "rank": 103,
    "source": "coinbase"
   },
   {
-   "close": 1.51,
-   "week_end": "2026-11-26",
-   "weeks_history": 44,
+   "close": 1.3,
+   "week_end": "2026-12-03",
+   "weeks_history": 45,
    "signals": [
     "RSI<30"
    ],
-   "rsi": 20.4,
+   "rsi": 17.2,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": null,
    "symbol": "BGB",
    "name": "Bitget Token",
-   "rank": 44,
+   "rank": 47,
    "source": "kraken"
   },
   {
-   "close": 1.51,
-   "week_end": "2026-11-26",
-   "weeks_history": 30,
+   "close": 1.35,
+   "week_end": "2026-12-03",
+   "weeks_history": 31,
    "signals": [
     "RSI<30"
    ],
-   "rsi": 25.4,
+   "rsi": 23.6,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": null,
    "symbol": "NEO",
    "name": "Neo",
-   "rank": 141,
+   "rank": 146,
    "source": "kraken"
   },
   {
-   "close": 0.01152,
-   "week_end": "2026-11-26",
-   "weeks_history": 46,
+   "close": 0.265849,
+   "week_end": "2026-12-03",
+   "weeks_history": 353,
    "signals": [
     "RSI<30"
    ],
-   "rsi": 26.9,
+   "rsi": 24.1,
+   "ma_period": 200,
+   "ma": 0.209315,
+   "dist_pct": 27.01,
+   "divergence": null,
+   "symbol": "TRX",
+   "name": "TRON",
+   "rank": 8,
+   "source": "kraken"
+  },
+  {
+   "close": 0.3907,
+   "week_end": "2026-12-13",
+   "weeks_history": 56,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 24.5,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": null,
-   "symbol": "FUN",
-   "name": "FunFair",
-   "rank": 134,
+   "symbol": "ASTER",
+   "name": "Aster",
+   "rank": 58,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.06216,
+   "week_end": "2026-12-03",
+   "weeks_history": 66,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 26.1,
+   "ma_period": null,
+   "ma": null,
+   "dist_pct": null,
+   "divergence": null,
+   "symbol": "OPEN",
+   "name": "Open Platform",
+   "rank": 172,
    "source": "kraken"
   },
   {
-   "close": 0.07442,
-   "week_end": "2026-11-26",
-   "weeks_history": 65,
+   "close": 450.59,
+   "week_end": "2026-12-13",
+   "weeks_history": 60,
    "signals": [
     "RSI<30"
    ],
@@ -141,49 +170,100 @@
    "ma": null,
    "dist_pct": null,
    "divergence": null,
-   "symbol": "OPEN",
-   "name": "Open Platform",
-   "rank": 165,
+   "symbol": "BNB",
+   "name": "Binance Coin",
+   "rank": 5,
+   "source": "coinbase"
+  },
+  {
+   "close": 47507.97,
+   "week_end": "2026-12-13",
+   "weeks_history": 216,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 27.9,
+   "ma_period": 200,
+   "ma": 68594.54,
+   "dist_pct": -30.74,
+   "divergence": null,
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "rank": 1,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.01607,
+   "week_end": "2026-12-03",
+   "weeks_history": 53,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 27.9,
+   "ma_period": null,
+   "ma": null,
+   "dist_pct": null,
+   "divergence": null,
+   "symbol": "STABLE",
+   "name": "Stable",
+   "rank": 76,
    "source": "kraken"
   },
   {
-   "close": 0.7392,
-   "week_end": "2026-12-06",
-   "weeks_history": 98,
+   "close": 0.004048,
+   "week_end": "2026-12-13",
+   "weeks_history": 192,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 28.5,
+   "ma_period": 100,
+   "ma": 0.013066,
+   "dist_pct": -69.02,
+   "divergence": null,
+   "symbol": "FLR",
+   "name": "Flare",
+   "rank": 83,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.007094,
+   "week_end": "2026-12-13",
+   "weeks_history": 216,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 28.5,
+   "ma_period": 200,
+   "ma": 0.06284,
+   "dist_pct": -88.71,
+   "divergence": null,
+   "symbol": "CHZ",
+   "name": "Chiliz",
+   "rank": 166,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.04801,
+   "week_end": "2026-12-13",
+   "weeks_history": 216,
    "signals": [
     "RSI<30"
    ],
    "rsi": 28.6,
-   "ma_period": null,
-   "ma": null,
-   "dist_pct": null,
+   "ma_period": 200,
+   "ma": 0.271161,
+   "dist_pct": -82.29,
    "divergence": null,
-   "symbol": "TRUMP",
-   "name": "OFFICIAL TRUMP",
-   "rank": 120,
+   "symbol": "1INCH",
+   "name": "1inch",
+   "rank": 170,
    "source": "coinbase"
   },
   {
-   "close": 0.903,
-   "week_end": "2026-11-26",
-   "weeks_history": 30,
-   "signals": [
-    "RSI<30"
-   ],
-   "rsi": 28.9,
-   "ma_period": null,
-   "ma": null,
-   "dist_pct": null,
-   "divergence": null,
-   "symbol": "GAS",
-   "name": "Gas",
-   "rank": 191,
-   "source": "kraken"
-  },
-  {
-   "close": 0.4715,
-   "week_end": "2026-12-06",
-   "weeks_history": 55,
+   "close": 0.7517,
+   "week_end": "2026-12-13",
+   "weeks_history": 99,
    "signals": [
     "RSI<30"
    ],
@@ -192,60 +272,121 @@
    "ma": null,
    "dist_pct": null,
    "divergence": null,
-   "symbol": "ASTER",
-   "name": "Aster",
-   "rank": 50,
+   "symbol": "TRUMP",
+   "name": "OFFICIAL TRUMP",
+   "rank": 115,
    "source": "coinbase"
   },
   {
-   "close": 0.05386,
-   "week_end": "2026-12-06",
+   "close": 0.8508,
+   "week_end": "2026-12-03",
+   "weeks_history": 31,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 29.5,
+   "ma_period": null,
+   "ma": null,
+   "dist_pct": null,
+   "divergence": null,
+   "symbol": "GAS",
+   "name": "Gas",
+   "rank": 194,
+   "source": "kraken"
+  },
+  {
+   "close": 0.03479,
+   "week_end": "2026-12-13",
    "weeks_history": 216,
    "signals": [
     "RSI<30"
    ],
-   "rsi": 30.0,
+   "rsi": 29.6,
    "ma_period": 200,
-   "ma": 0.273638,
-   "dist_pct": -80.32,
+   "ma": 0.093112,
+   "dist_pct": -62.64,
    "divergence": null,
-   "symbol": "1INCH",
-   "name": "1inch",
-   "rank": 170,
+   "symbol": "CRO",
+   "name": "Crypto.com Chain",
+   "rank": 80,
    "source": "coinbase"
   },
   {
-   "close": 35.22,
-   "week_end": "2026-12-06",
+   "close": 0.5229,
+   "week_end": "2026-12-13",
    "weeks_history": 216,
    "signals": [
-    "200WMA"
+    "RSI<30"
    ],
-   "rsi": 43.8,
+   "rsi": 29.6,
    "ma_period": 200,
-   "ma": 35.5,
-   "dist_pct": -0.79,
+   "ma": 4.3,
+   "dist_pct": -87.83,
    "divergence": null,
-   "symbol": "DASH",
-   "name": "Dash",
-   "rank": 70,
+   "symbol": "DOT",
+   "name": "Polkadot",
+   "rank": 52,
    "source": "coinbase"
   },
   {
-   "close": 0.002176,
-   "week_end": "2026-11-26",
-   "weeks_history": 45,
+   "close": 79.81,
+   "week_end": "2026-12-13",
+   "weeks_history": 216,
+   "signals": [
+    "RSI<30"
+   ],
+   "rsi": 29.7,
+   "ma_period": 200,
+   "ma": 162.41,
+   "dist_pct": -50.86,
+   "divergence": null,
+   "symbol": "GNO",
+   "name": "Gnosis",
+   "rank": 97,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.1114,
+   "week_end": "2026-12-13",
+   "weeks_history": 216,
    "signals": [
     "Bull.div"
    ],
-   "rsi": 47.2,
+   "rsi": 53.5,
+   "ma_period": 200,
+   "ma": 0.168325,
+   "dist_pct": -33.82,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 34,
+    "age_weeks": 3,
+    "low1": 0.08,
+    "low2": 0.07,
+    "rsi1": 30.9,
+    "rsi2": 39.0,
+    "date1": "2026-03-29",
+    "date2": "2026-11-22"
+   },
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "rank": 44,
+   "source": "coinbase"
+  },
+  {
+   "close": 0.001903,
+   "week_end": "2026-12-03",
+   "weeks_history": 46,
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 43.0,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": {
     "type": "regulier",
     "weeks_apart": 7,
-    "age_weeks": 4,
+    "age_weeks": 5,
     "low1": 0.0,
     "low2": 0.0,
     "rsi1": 21.8,
@@ -255,24 +396,24 @@
    },
    "symbol": "TEL",
    "name": "Telcoin",
-   "rank": 101,
+   "rank": 108,
    "source": "kraken"
   },
   {
-   "close": 0.3163,
-   "week_end": "2026-11-26",
-   "weeks_history": 72,
+   "close": 0.2823,
+   "week_end": "2026-12-03",
+   "weeks_history": 73,
    "signals": [
     "Bull.div"
    ],
-   "rsi": 46.6,
+   "rsi": 41.7,
    "ma_period": null,
    "ma": null,
    "dist_pct": null,
    "divergence": {
     "type": "regulier",
     "weeks_apart": 34,
-    "age_weeks": 6,
+    "age_weeks": 7,
     "low1": 0.3,
     "low2": 0.28,
     "rsi1": 20.8,
@@ -282,9 +423,27 @@
    },
    "symbol": "SOSO",
    "name": "SoSoValue",
-   "rank": 148,
+   "rank": 159,
    "source": "kraken"
   }
  ],
- "signals_intraweek": []
+ "signals_intraweek": [
+  {
+   "close": 317.69,
+   "week_end": "2026-12-03",
+   "weeks_history": 519,
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 35.6,
+   "ma_period": 200,
+   "ma": 257.94,
+   "dist_pct": 23.17,
+   "divergence": null,
+   "symbol": "XMR",
+   "name": "Monero",
+   "rank": 16,
+   "source": "kraken"
+  }
+ ]
 }
