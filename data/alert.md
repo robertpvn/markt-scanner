@@ -1,56 +1,57 @@
-De wekelijkse scan van 2026-12-05 vond **48 aandelen** die aan de criteria voldoen, waarvan **25** met een bullish divergentie.
+De wekelijkse scan van 2026-12-12 vond **49 aandelen** die aan de criteria voldoen, waarvan **22** met een bullish divergentie.
 
 | Ticker | Bedrijf | Index | Signaal | Slot | RSI (w) | 200WMA | Afstand | Divergentie |
 |---|---|---|---|---:|---:|---:|---:|---|
-| **COIN** | Coinbase | S&P 500 | RSI<30 | 91.32 | 28.4 | 190.8 | -52.1% | – |
-| **OXY** | Occidental Petroleum | S&P 500 | 200WMA | 54.56 | 45.6 | 54.57 | -0.0% | – |
-| **AZO** | AutoZone | S&P 500 | 200WMA | 3145.99 | 49.4 | 3149.07 | -0.1% | – |
-| **AVY** | Avery Dennison | S&P 500 | 200WMA | 186.44 | 58.4 | 185.95 | +0.3% | – |
-| **ADM** | Archer Daniels Midland | S&P 500 | 200WMA | 66.02 | 36.7 | 65.76 | +0.4% | – |
-| **PFE** | Pfizer | S&P 500 | 200WMA | 28.86 | 55.7 | 28.72 | +0.5% | – |
-| **F** | Ford Motor Company | S&P 500 | 200WMA | 11.98 | 44.3 | 12.05 | -0.6% | – |
-| **AON** | Aon plc | S&P 500 | 200WMA | 333.37 | 52.7 | 335.47 | -0.6% | – |
-| **MDLZ** | Mondelez International | S&P 500 + Nasdaq-100 | 200WMA | 66.53 | 59.3 | 65.89 | +1.0% | – |
-| **HAL** | Halliburton | S&P 500 | 200WMA | 31.66 | 44.8 | 32.01 | -1.1% | – |
-| **CDNS** | Cadence Design Systems | S&P 500 + Nasdaq-100 | 200WMA | 292.62 | 43.2 | 289.45 | +1.1% | – |
-| **ZBH** | Zimmer Biomet | S&P 500 | 200WMA | 109.18 | 62.8 | 107.91 | +1.2% | – |
-| **MCD** | McDonald's | S&P 500 | 200WMA | 284.64 | 59.6 | 288.11 | -1.2% | – |
-| **SW** | Smurfit Westrock | S&P 500 | 200WMA | 42.02 | 47.8 | 42.59 | -1.3% | – |
-| **DVN** | Devon Energy | S&P 500 | 200WMA | 43.59 | 46.3 | 43.01 | +1.4% | – |
-| **ISRG** | Intuitive Surgical | S&P 500 + Nasdaq-100 | 200WMA | 421.63 | 50.4 | 427.38 | -1.4% | – |
-| **ROP** | Roper Technologies | S&P 500 + Nasdaq-100 | 200WMA | 492.57 | 69.1 | 485.49 | +1.5% | – |
-| **ODFL** | Old Dominion | S&P 500 + Nasdaq-100 | 200WMA | 181.92 | 46.8 | 184.65 | -1.5% | – |
-| **EL** | Estée Lauder Companies (The) | S&P 500 | 200WMA | 114.03 | 62.1 | 115.9 | -1.6% | – |
-| **UHS** | Universal Health Services | S&P 500 | 200WMA | 178.05 | 49.7 | 175.15 | +1.6% | – |
-| **SRE** | Sempra | S&P 500 | 200WMA | 81.83 | 46.6 | 80.45 | +1.7% | – |
-| **VMRK** | Vivmark Residential | S&P 500 | 200WMA | 66.39 | 55.6 | 65.15 | +1.9% | – |
-| **CDW** | CDW Corporation | S&P 500 | 200WMA | 183.99 | 65.4 | 180.52 | +1.9% | – |
-| **ARES** | Ares Management | S&P 500 | 200WMA-intraweek + Verborgen bull.div | 137.75 | 55.8 | 135.02 | +2.0% | verborgen ↘ RSI 43.8→38.3 (2026-06-29 → 2026-10-12) |
-| **LDOS** | Leidos | S&P 500 | 200WMA-intraweek + Bull.div | 140.67 | 54.8 | 136.99 | +2.7% | regulier ↗ RSI 27.0→41.9 (2026-05-18 → 2026-10-05) |
-| **BR** | Broadridge Financial Solutions | S&P 500 | Bull.div | 180.62 | 53.9 | 196.85 | -8.2% | regulier ↗ RSI 20.8→49.6 (2026-02-09 → 2026-10-05) |
-| **FRT** | Federal Realty Investment Trust | S&P 500 | Verborgen bull.div | 113.18 | 50.5 | 103.62 | +9.2% | verborgen ↘ RSI 51.5→36.3 (2026-03-23 → 2026-10-12) |
-| **TMUS** | T-Mobile US | S&P 500 + Nasdaq-100 | Bull.div | 168.17 | 46.8 | 189.05 | -11.0% | regulier ↗ RSI 29.8→39.0 (2026-01-19 → 2026-10-26) |
-| **KMB** | Kimberly-Clark | S&P 500 | Bull.div | 109.77 | 56.2 | 123.72 | -11.3% | regulier ↗ RSI 26.7→40.4 (2026-01-05 → 2026-10-05) |
-| **SCHW** | Charles Schwab Corporation | S&P 500 | Verborgen bull.div | 89.89 | 41.0 | 78.7 | +14.2% | verborgen ↘ RSI 39.7→33.9 (2026-05-25 → 2026-10-26) |
-| **SBAC** | SBA Communications | S&P 500 | Bull.div | 181.7 | 47.9 | 213.39 | -14.8% | regulier ↗ RSI 32.0→47.9 (2026-01-05 → 2026-10-05) |
-| **KEY** | KeyCorp | S&P 500 | Verborgen bull.div | 19.22 | 39.3 | 16.67 | +15.3% | verborgen ↘ RSI 47.4→37.5 (2026-03-16 → 2026-10-12) |
-| **SBUX** | Starbucks | S&P 500 + Nasdaq-100 | Verborgen bull.div | 109.37 | 60.2 | 94.87 | +15.3% | verborgen ↘ RSI 44.9→36.8 (2026-03-23 → 2026-10-05) |
-| **MAA** | Mid-America Apartment Communities | S&P 500 | Bull.div | 118.38 | 42.7 | 140.84 | -15.9% | regulier ↗ RSI 29.2→34.2 (2026-03-23 → 2026-10-05) |
-| **CVS** | CVS Health | S&P 500 | Verborgen bull.div | 86.05 | 46.3 | 72.8 | +18.2% | verborgen ↘ RSI 46.7→41.3 (2026-03-30 → 2026-11-02) |
-| **PNC** | PNC Financial Services | S&P 500 | Verborgen bull.div | 212.82 | 41.1 | 178.89 | +19.0% | verborgen ↘ RSI 46.6→38.8 (2026-03-16 → 2026-10-12) |
-| **NVR** | NVR, Inc. | S&P 500 | Bull.div | 5667.34 | 41.4 | 7104.13 | -20.2% | regulier ↗ RSI 30.2→40.4 (2026-03-16 → 2026-10-19) |
-| **GL** | Globe Life | S&P 500 | Verborgen bull.div | 154.41 | 43.4 | 125.13 | +23.4% | verborgen ↘ RSI 67.5→41.0 (2026-06-01 → 2026-10-19) |
-| **GD** | General Dynamics | S&P 500 | Verborgen bull.div | 377.11 | 56.5 | 292.25 | +29.0% | verborgen ↘ RSI 52.2→38.7 (2026-04-27 → 2026-10-05) |
-| **MS** | Morgan Stanley | S&P 500 | Verborgen bull.div | 169.9 | 36.8 | 130.4 | +30.3% | verborgen ↘ RSI 41.1→35.6 (2026-03-09 → 2026-10-12) |
-| **CPRT** | Copart | S&P 500 + Nasdaq-100 | Bull.div | 28.38 | 42.6 | 45.1 | -37.1% | regulier ↗ RSI 27.7→38.0 (2026-07-20 → 2026-10-12) |
-| **BSX** | Boston Scientific | S&P 500 | Bull.div | 44.97 | 43.2 | 72.2 | -37.7% | regulier ↗ RSI 24.0→34.3 (2026-07-13 → 2026-10-26) |
-| **SPG** | Simon Property Group | S&P 500 | Verborgen bull.div | 232.59 | 62.4 | 163.65 | +42.1% | verborgen ↘ RSI 57.6→41.2 (2026-01-12 → 2026-10-05) |
-| **PH** | Parker Hannifin | S&P 500 | Verborgen bull.div | 951.1 | 51.5 | 653.22 | +45.6% | verborgen ↘ RSI 48.8→39.8 (2026-06-01 → 2026-10-19) |
-| **SKYD** | Skydance | S&P 500 | Bull.div | 6.41 | 34.2 | 12.7 | -49.5% | regulier ↗ RSI 31.9→38.1 (2026-02-09 → 2026-10-19) |
-| **CSGP** | CoStar Group | S&P 500 | Bull.div | 33.43 | 50.3 | 69.0 | -51.5% | regulier ↗ RSI 27.1→42.1 (2026-05-11 → 2026-10-26) |
-| **ARE** | Alexandria Real Estate Equities | S&P 500 | Bull.div | 39.62 | 39.7 | 90.75 | -56.3% | regulier ↗ RSI 30.8→36.3 (2026-03-30 → 2026-10-26) |
-| **GE** | GE Aerospace | S&P 500 | Verborgen bull.div | 336.82 | 53.8 | 204.09 | +65.0% | verborgen ↘ RSI 45.3→37.0 (2026-04-20 → 2026-10-19) |
+| **FIS** | Fidelity National Information Services | S&P 500 | RSI<30 | 22.91 | 28.1 | 62.49 | -63.3% | – |
+| **HBAN** | Huntington Bancshares | S&P 500 | RSI<30 | 12.64 | 29.5 | 14.65 | -13.7% | – |
+| **APTV** | Aptiv | S&P 500 | RSI<30 | 36.34 | 29.8 | 74.16 | -51.0% | – |
+| **QCOM** | Qualcomm | S&P 500 + Nasdaq-100 | 200WMA | 155.65 | 45.1 | 155.73 | -0.1% | – |
+| **BR** | Broadridge Financial Solutions | S&P 500 | 200WMA | 196.97 | 61.4 | 197.1 | -0.1% | – |
+| **AZO** | AutoZone | S&P 500 | 200WMA | 3165.59 | 50.3 | 3152.33 | +0.4% | – |
+| **TXT** | Textron | S&P 500 | 200WMA | 81.06 | 46.6 | 81.54 | -0.6% | – |
+| **DHR** | Danaher Corporation | S&P 500 | 200WMA | 222.37 | 53.7 | 220.74 | +0.7% | – |
+| **PRU** | Prudential Financial | S&P 500 | 200WMA | 105.94 | 40.3 | 106.75 | -0.8% | – |
+| **LOW** | Lowe's | S&P 500 | 200WMA | 228.63 | 55.8 | 230.46 | -0.8% | – |
+| **CNC** | Centene Corporation | S&P 500 | 200WMA | 60.89 | 46.3 | 60.39 | +0.8% | – |
+| **NRG** | NRG Energy | S&P 500 | 200WMA | 96.77 | 42.6 | 97.68 | -0.9% | – |
+| **NCLH** | Norwegian Cruise Line Holdings | S&P 500 | 200WMA | 19.09 | 56.7 | 19.27 | -1.0% | – |
+| **ZBH** | Zimmer Biomet | S&P 500 | 200WMA | 106.69 | 59.6 | 107.8 | -1.0% | – |
+| **CEG** | Constellation Energy | S&P 500 + Nasdaq-100 | 200WMA | 225.93 | 41.5 | 223.56 | +1.1% | – |
+| **HD** | Home Depot (The) | S&P 500 | 200WMA | 346.02 | 54.6 | 349.83 | -1.1% | – |
+| **O** | Realty Income | S&P 500 | 200WMA | 58.79 | 47.6 | 58.12 | +1.1% | – |
+| **DHI** | D. R. Horton | S&P 500 | 200WMA | 143.67 | 47.8 | 141.97 | +1.2% | – |
+| **TFC** | Truist Financial | S&P 500 | 200WMA | 42.15 | 35.4 | 41.64 | +1.2% | – |
+| **NVDA** | Nvidia | S&P 500 + Nasdaq-100 | 200WMA | 127.53 | 31.1 | 125.91 | +1.3% | – |
+| **HPQ** | HP Inc. | S&P 500 | 200WMA | 28.39 | 49.1 | 28.76 | -1.3% | – |
+| **IFF** | International Flavors & Fragrances | S&P 500 | 200WMA | 81.7 | 48.8 | 80.63 | +1.3% | – |
+| **PPG** | PPG Industries | S&P 500 | 200WMA | 120.52 | 55.3 | 122.35 | -1.5% | – |
+| **MCD** | McDonald's | S&P 500 | 200WMA | 283.78 | 59.0 | 288.22 | -1.5% | – |
+| **UHS** | Universal Health Services | S&P 500 | 200WMA | 178.02 | 49.7 | 175.31 | +1.6% | – |
+| **VMRK** | Vivmark Residential | S&P 500 | 200WMA | 66.17 | 55.0 | 65.16 | +1.6% | – |
+| **MDLZ** | Mondelez International | S&P 500 + Nasdaq-100 | 200WMA | 64.59 | 53.6 | 65.89 | -2.0% | – |
+| **NWSA** | News Corp (Class A) | S&P 500 | Verborgen bull.div | 26.12 | 43.7 | 25.36 | +3.0% | verborgen ↘ RSI 47.7→38.9 (2026-06-22 → 2026-11-16) |
+| **FRT** | Federal Realty Investment Trust | S&P 500 | Verborgen bull.div | 109.67 | 44.7 | 103.62 | +5.8% | verborgen ↘ RSI 51.5→36.3 (2026-03-23 → 2026-10-12) |
+| **KEY** | KeyCorp | S&P 500 | Verborgen bull.div | 17.91 | 34.0 | 16.66 | +7.5% | verborgen ↘ RSI 47.4→37.5 (2026-03-16 → 2026-10-12) |
+| **CVS** | CVS Health | S&P 500 | Verborgen bull.div | 80.16 | 41.1 | 72.75 | +10.2% | verborgen ↘ RSI 46.7→41.3 (2026-03-30 → 2026-11-02) |
+| **PNC** | PNC Financial Services | S&P 500 | Verborgen bull.div | 197.44 | 34.7 | 179.08 | +10.2% | verborgen ↘ RSI 46.6→38.8 (2026-03-16 → 2026-10-12) |
+| **SCHW** | Charles Schwab Corporation | S&P 500 | Verborgen bull.div | 90.36 | 41.8 | 78.75 | +14.7% | verborgen ↘ RSI 39.7→33.9 (2026-05-25 → 2026-10-26) |
+| **TMUS** | T-Mobile US | S&P 500 + Nasdaq-100 | Bull.div | 158.27 | 41.7 | 189.12 | -16.3% | regulier ↗ RSI 29.8→39.0 (2026-01-19 → 2026-10-26) |
+| **DVA** | DaVita | S&P 500 | Verborgen bull.div | 160.51 | 39.1 | 137.65 | +16.6% | verborgen ↘ RSI 58.4→38.6 (2026-04-13 → 2026-11-16) |
+| **GL** | Globe Life | S&P 500 | Verborgen bull.div | 147.35 | 38.8 | 125.26 | +17.6% | verborgen ↘ RSI 67.5→41.0 (2026-06-01 → 2026-10-19) |
+| **ROK** | Rockwell Automation | S&P 500 | Verborgen bull.div | 386.16 | 43.2 | 328.2 | +17.7% | verborgen ↘ RSI 45.4→36.4 (2026-03-30 → 2026-11-16) |
+| **MS** | Morgan Stanley | S&P 500 | Verborgen bull.div | 162.16 | 33.4 | 130.72 | +24.1% | verborgen ↘ RSI 41.1→35.6 (2026-03-09 → 2026-10-12) |
+| **NVR** | NVR, Inc. | S&P 500 | Bull.div | 5318.78 | 37.0 | 7105.33 | -25.1% | regulier ↗ RSI 30.2→40.4 (2026-03-16 → 2026-10-19) |
+| **CPRT** | Copart | S&P 500 + Nasdaq-100 | Bull.div | 32.02 | 52.4 | 45.09 | -29.0% | regulier ↗ RSI 27.7→38.0 (2026-07-20 → 2026-10-12) |
+| **MKC** | McCormick & Company | S&P 500 | Bull.div | 48.46 | 45.7 | 69.56 | -30.3% | regulier ↗ RSI 30.0→42.7 (2026-03-30 → 2026-11-16) |
+| **BSX** | Boston Scientific | S&P 500 | Bull.div | 43.96 | 41.6 | 72.18 | -39.1% | regulier ↗ RSI 24.0→34.3 (2026-07-13 → 2026-10-26) |
+| **IVZ** | Invesco | S&P 500 | Verborgen bull.div | 27.75 | 46.5 | 19.88 | +39.6% | verborgen ↘ RSI 51.0→41.3 (2026-06-22 → 2026-11-16) |
+| **PH** | Parker Hannifin | S&P 500 | Verborgen bull.div | 935.62 | 49.7 | 656.15 | +42.6% | verborgen ↘ RSI 48.8→39.8 (2026-06-01 → 2026-10-19) |
+| **JCI** | Johnson Controls | S&P 500 | Verborgen bull.div | 134.19 | 45.3 | 92.15 | +45.6% | verborgen ↘ RSI 60.1→41.4 (2026-03-30 → 2026-11-16) |
+| **CSGP** | CoStar Group | S&P 500 | Bull.div | 32.58 | 48.5 | 68.78 | -52.6% | regulier ↗ RSI 27.1→42.1 (2026-05-11 → 2026-10-26) |
+| **ARE** | Alexandria Real Estate Equities | S&P 500 | Bull.div | 37.63 | 37.6 | 90.11 | -58.2% | regulier ↗ RSI 30.8→36.3 (2026-03-30 → 2026-10-26) |
+| **GE** | GE Aerospace | S&P 500 | Verborgen bull.div | 346.19 | 56.3 | 205.49 | +68.5% | verborgen ↘ RSI 45.3→37.0 (2026-04-20 → 2026-10-19) |
+| **CSCO** | Cisco | S&P 500 + Nasdaq-100 | Verborgen bull.div | 117.58 | 59.3 | 67.2 | +75.0% | verborgen ↘ RSI 56.0→37.5 (2026-03-09 → 2026-11-16) |
 
-Daarnaast raakten **14** aandelen de 200-weeks MA alleen intraweek aan; die staan in REPORT.md.
+Daarnaast raakten **22** aandelen de 200-weeks MA alleen intraweek aan; die staan in REPORT.md.
 
 _Geen beleggingsadvies._

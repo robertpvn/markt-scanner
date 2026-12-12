@@ -43,12 +43,6 @@
    "Nasdaq-100"
   ]
  },
- "AES": {
-  "name": "AES Corporation",
-  "indices": [
-   "S&P 500"
-  ]
- },
  "AFL": {
   "name": "Aflac",
   "indices": [
@@ -383,12 +377,6 @@
  },
  "BBY": {
   "name": "Best Buy",
-  "indices": [
-   "S&P 500"
-  ]
- },
- "TECH": {
-  "name": "Bio-Techne",
   "indices": [
    "S&P 500"
   ]
@@ -2433,6 +2421,12 @@
    "S&P 500"
   ]
  },
+ "RKT": {
+  "name": "Rocket Companies",
+  "indices": [
+   "S&P 500"
+  ]
+ },
  "ROK": {
   "name": "Rockwell Automation",
   "indices": [
@@ -2517,6 +2511,12 @@
  },
  "NOW": {
   "name": "ServiceNow",
+  "indices": [
+   "S&P 500"
+  ]
+ },
+ "SN": {
+  "name": "SharkNinja",
   "indices": [
    "S&P 500"
   ]
@@ -3169,14 +3169,14 @@
    "Nasdaq-100"
   ]
  },
- "NBIS": {
-  "name": "Nebius Group N.V. Class A Ordinary Shares",
+ "MSTR": {
+  "name": "Strategy Inc Common Stock Class A",
   "indices": [
    "Nasdaq-100"
   ]
  },
- "MSTR": {
-  "name": "Strategy Inc Common Stock Class A",
+ "NBIS": {
+  "name": "Nebius Group N.V. Class A Ordinary Shares",
   "indices": [
    "Nasdaq-100"
   ]
