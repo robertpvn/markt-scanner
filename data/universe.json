@@ -3145,20 +3145,14 @@
    "Nasdaq-100"
   ]
  },
- "TRI": {
-  "name": "Thomson Reuters Corporation Common Shares",
-  "indices": [
-   "Nasdaq-100"
-  ]
- },
  "FER": {
   "name": "Ferrovial N.V. Ordinary Shares",
   "indices": [
    "Nasdaq-100"
   ]
  },
- "RKLB": {
-  "name": "Rocket Lab Corporation Common Stock",
+ "TRI": {
+  "name": "Thomson Reuters Corporation Common Shares",
   "indices": [
    "Nasdaq-100"
   ]
@@ -3169,8 +3163,14 @@
    "Nasdaq-100"
   ]
  },
- "MSTR": {
-  "name": "Strategy Inc Common Stock Class A",
+ "RKLB": {
+  "name": "Rocket Lab Corporation Common Stock",
+  "indices": [
+   "Nasdaq-100"
+  ]
+ },
+ "CRWV": {
+  "name": "CoreWeave, Inc. Class A Common Stock",
   "indices": [
    "Nasdaq-100"
   ]
@@ -3181,8 +3181,8 @@
    "Nasdaq-100"
   ]
  },
- "CRWV": {
-  "name": "CoreWeave, Inc. Class A Common Stock",
+ "MSTR": {
+  "name": "Strategy Inc Common Stock Class A",
   "indices": [
    "Nasdaq-100"
   ]
