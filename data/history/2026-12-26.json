@@ -1,0 +1,869 @@
+{
+ "scan_date_utc": "2026-12-26T14:21:13+00:00",
+ "criteria": {
+  "ma": "slotkoers binnen \u00b12% van de 200-weeks SMA",
+  "ma_intraweek": "week-range (high/low) raakte de 200-weeks SMA, slot verder weg",
+  "rsi": "RSI(14) weekly < 30",
+  "divergentie": "koers lagere bodem + RSI hogere bodem (regulier), of koers hogere bodem + RSI lagere bodem in stijgende trend (verborgen)"
+ },
+ "universe_size": 518,
+ "tickers_scanned": 518,
+ "signal_count": 36,
+ "intraweek_count": 9,
+ "divergence_count": 22,
+ "warnings": [],
+ "signals": [
+  {
+   "close": 198.3,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 60.9,
+   "sma200w": 197.63,
+   "dist_pct": 0.34,
+   "divergence": null,
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions",
+   "index": "S&P 500"
+  },
+  {
+   "close": 287.03,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 60.5,
+   "sma200w": 288.4,
+   "dist_pct": -0.47,
+   "divergence": null,
+   "ticker": "MCD",
+   "name": "McDonald's",
+   "index": "S&P 500"
+  },
+  {
+   "close": 88.5,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 44.3,
+   "sma200w": 87.9,
+   "dist_pct": 0.68,
+   "divergence": null,
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "index": "S&P 500"
+  },
+  {
+   "close": 38.71,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 59.7,
+   "sma200w": 39.0,
+   "dist_pct": -0.75,
+   "divergence": null,
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "index": "S&P 500"
+  },
+  {
+   "close": 106.63,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 58.6,
+   "sma200w": 107.61,
+   "dist_pct": -0.91,
+   "divergence": null,
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet",
+   "index": "S&P 500"
+  },
+  {
+   "close": 116.71,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 47.2,
+   "sma200w": 117.79,
+   "dist_pct": -0.92,
+   "divergence": null,
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "index": "S&P 500"
+  },
+  {
+   "close": 82.41,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 49.2,
+   "sma200w": 81.6,
+   "dist_pct": 0.99,
+   "divergence": null,
+   "ticker": "TXT",
+   "name": "Textron",
+   "index": "S&P 500"
+  },
+  {
+   "close": 75.58,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 51.5,
+   "sma200w": 74.78,
+   "dist_pct": 1.07,
+   "divergence": null,
+   "ticker": "PEG",
+   "name": "Public Service Enterprise Group",
+   "index": "S&P 500"
+  },
+  {
+   "close": 440.53,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 51.0,
+   "sma200w": 435.38,
+   "dist_pct": 1.18,
+   "divergence": null,
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 79.34,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 44.7,
+   "sma200w": 80.45,
+   "dist_pct": -1.38,
+   "divergence": null,
+   "ticker": "SRE",
+   "name": "Sempra",
+   "index": "S&P 500"
+  },
+  {
+   "close": 139.63,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 53.9,
+   "sma200w": 137.58,
+   "dist_pct": 1.49,
+   "divergence": null,
+   "ticker": "LDOS",
+   "name": "Leidos",
+   "index": "S&P 500"
+  },
+  {
+   "close": 47.03,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 45.9,
+   "sma200w": 46.31,
+   "dist_pct": 1.55,
+   "divergence": null,
+   "ticker": "SLB",
+   "name": "Schlumberger",
+   "index": "S&P 500"
+  },
+  {
+   "close": 43.59,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 47.5,
+   "sma200w": 42.78,
+   "dist_pct": 1.9,
+   "divergence": null,
+   "ticker": "DVN",
+   "name": "Devon Energy",
+   "index": "S&P 500"
+  },
+  {
+   "close": 438.28,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA"
+   ],
+   "rsi": 53.9,
+   "sma200w": 430.1,
+   "dist_pct": 1.9,
+   "divergence": null,
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 26.87,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 47.7,
+   "sma200w": 25.45,
+   "dist_pct": 5.6,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 21,
+    "age_weeks": 5,
+    "low1": 24.35,
+    "low2": 24.95,
+    "rsi1": 47.7,
+    "rsi2": 38.9,
+    "date1": "2026-06-22",
+    "date2": "2026-11-16"
+   },
+   "ticker": "NWSA",
+   "name": "News Corp (Class A)",
+   "index": "S&P 500"
+  },
+  {
+   "close": 172.89,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 50.6,
+   "sma200w": 189.34,
+   "dist_pct": -8.69,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 40,
+    "age_weeks": 8,
+    "low1": 181.36,
+    "low2": 143.75,
+    "rsi1": 29.8,
+    "rsi2": 39.0,
+    "date1": "2026-01-19",
+    "date2": "2026-10-26"
+   },
+   "ticker": "TMUS",
+   "name": "T-Mobile US",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 80.43,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 42.0,
+   "sma200w": 72.68,
+   "dist_pct": 10.67,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 31,
+    "age_weeks": 7,
+    "low1": 69.51,
+    "low2": 77.33,
+    "rsi1": 46.7,
+    "rsi2": 41.3,
+    "date1": "2026-03-30",
+    "date2": "2026-11-02"
+   },
+   "ticker": "CVS",
+   "name": "CVS Health",
+   "index": "S&P 500"
+  },
+  {
+   "close": 123.54,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 51.4,
+   "sma200w": 140.1,
+   "dist_pct": -11.82,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 35,
+    "age_weeks": 4,
+    "low1": 120.3,
+    "low2": 111.71,
+    "rsi1": 29.2,
+    "rsi2": 41.3,
+    "date1": "2026-03-23",
+    "date2": "2026-11-23"
+   },
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "index": "S&P 500"
+  },
+  {
+   "close": 165.17,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 42.5,
+   "sma200w": 138.45,
+   "dist_pct": 19.3,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 31,
+    "age_weeks": 5,
+    "low1": 143.07,
+    "low2": 152.17,
+    "rsi1": 58.4,
+    "rsi2": 38.6,
+    "date1": "2026-04-13",
+    "date2": "2026-11-16"
+   },
+   "ticker": "DVA",
+   "name": "DaVita",
+   "index": "S&P 500"
+  },
+  {
+   "close": 95.54,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 50.0,
+   "sma200w": 78.89,
+   "dist_pct": 21.11,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 22,
+    "age_weeks": 8,
+    "low1": 83.96,
+    "low2": 87.37,
+    "rsi1": 39.7,
+    "rsi2": 33.9,
+    "date1": "2026-05-25",
+    "date2": "2026-10-26"
+   },
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "index": "S&P 500"
+  },
+  {
+   "close": 404.33,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 47.5,
+   "sma200w": 329.27,
+   "dist_pct": 22.8,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 33,
+    "age_weeks": 5,
+    "low1": 347.53,
+    "low2": 360.47,
+    "rsi1": 45.4,
+    "rsi2": 36.4,
+    "date1": "2026-03-30",
+    "date2": "2026-11-16"
+   },
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "index": "S&P 500"
+  },
+  {
+   "close": 34.14,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 57.2,
+   "sma200w": 45.08,
+   "dist_pct": -24.26,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 37,
+    "age_weeks": 3,
+    "low1": 32.2,
+    "low2": 27.68,
+    "rsi1": 26.8,
+    "rsi2": 42.6,
+    "date1": "2026-03-16",
+    "date2": "2026-11-30"
+   },
+   "ticker": "CPRT",
+   "name": "Copart",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 59.07,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 43.6,
+   "sma200w": 83.1,
+   "dist_pct": -28.92,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 29,
+    "age_weeks": 3,
+    "low1": 58.89,
+    "low2": 56.77,
+    "rsi1": 25.2,
+    "rsi2": 45.8,
+    "date1": "2026-05-11",
+    "date2": "2026-11-30"
+   },
+   "ticker": "COO",
+   "name": "Cooper Companies (The)",
+   "index": "S&P 500"
+  },
+  {
+   "close": 48.09,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 45.5,
+   "sma200w": 69.28,
+   "dist_pct": -30.58,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 33,
+    "age_weeks": 5,
+    "low1": 47.52,
+    "low2": 44.67,
+    "rsi1": 30.0,
+    "rsi2": 42.7,
+    "date1": "2026-03-30",
+    "date2": "2026-11-16"
+   },
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "index": "S&P 500"
+  },
+  {
+   "close": 57.07,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 39.1,
+   "sma200w": 43.29,
+   "dist_pct": 31.82,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 34,
+    "age_weeks": 4,
+    "low1": 40.63,
+    "low2": 49.16,
+    "rsi1": 64.4,
+    "rsi2": 38.1,
+    "date1": "2026-03-30",
+    "date2": "2026-11-23"
+   },
+   "ticker": "INTC",
+   "name": "Intel",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 143.9,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 45.6,
+   "sma200w": 229.75,
+   "dist_pct": -37.37,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 23,
+    "age_weeks": 3,
+    "low1": 138.79,
+    "low2": 126.5,
+    "rsi1": 31.1,
+    "rsi2": 38.4,
+    "date1": "2026-06-22",
+    "date2": "2026-11-30"
+   },
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "index": "S&P 500"
+  },
+  {
+   "close": 28.3,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 48.8,
+   "sma200w": 19.97,
+   "dist_pct": 41.68,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 21,
+    "age_weeks": 5,
+    "low1": 25.59,
+    "low2": 26.31,
+    "rsi1": 51.0,
+    "rsi2": 41.3,
+    "date1": "2026-06-22",
+    "date2": "2026-11-16"
+   },
+   "ticker": "IVZ",
+   "name": "Invesco",
+   "index": "S&P 500"
+  },
+  {
+   "close": 284.41,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 40.5,
+   "sma200w": 540.32,
+   "dist_pct": -47.36,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 34,
+    "age_weeks": 3,
+    "low1": 342.11,
+    "low2": 263.13,
+    "rsi1": 30.1,
+    "rsi2": 38.1,
+    "date1": "2026-04-06",
+    "date2": "2026-11-30"
+   },
+   "ticker": "INTU",
+   "name": "Intuit",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 32.16,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Bull.div"
+   ],
+   "rsi": 48.2,
+   "sma200w": 68.35,
+   "dist_pct": -52.95,
+   "divergence": {
+    "type": "regulier",
+    "weeks_apart": 24,
+    "age_weeks": 8,
+    "low1": 31.36,
+    "low2": 26.86,
+    "rsi1": 27.1,
+    "rsi2": 42.1,
+    "date1": "2026-05-11",
+    "date2": "2026-10-26"
+   },
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "index": "S&P 500"
+  },
+  {
+   "close": 142.37,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 50.6,
+   "sma200w": 92.93,
+   "dist_pct": 53.19,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 33,
+    "age_weeks": 5,
+    "low1": 125.91,
+    "low2": 128.67,
+    "rsi1": 60.1,
+    "rsi2": 41.4,
+    "date1": "2026-03-30",
+    "date2": "2026-11-16"
+   },
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "index": "S&P 500"
+  },
+  {
+   "close": 160.61,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 44.8,
+   "sma200w": 96.95,
+   "dist_pct": 65.66,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 38,
+    "age_weeks": 4,
+    "low1": 75.24,
+    "low2": 117.8,
+    "rsi1": 57.1,
+    "rsi2": 39.5,
+    "date1": "2026-03-02",
+    "date2": "2026-11-23"
+   },
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 85.31,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 46.2,
+   "sma200w": 49.96,
+   "dist_pct": 70.76,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 37,
+    "age_weeks": 4,
+    "low1": 58.53,
+    "low2": 60.93,
+    "rsi1": 55.4,
+    "rsi2": 36.7,
+    "date1": "2026-03-09",
+    "date2": "2026-11-23"
+   },
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "index": "S&P 500"
+  },
+  {
+   "close": 133.23,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 67.0,
+   "sma200w": 68.03,
+   "dist_pct": 95.85,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 36,
+    "age_weeks": 5,
+    "low1": 75.2,
+    "low2": 89.99,
+    "rsi1": 56.0,
+    "rsi2": 37.5,
+    "date1": "2026-03-09",
+    "date2": "2026-11-16"
+   },
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 601.03,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 46.8,
+   "sma200w": 248.46,
+   "dist_pct": 141.9,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 37,
+    "age_weeks": 4,
+    "low1": 342.0,
+    "low2": 432.04,
+    "rsi1": 64.9,
+    "rsi2": 40.0,
+    "date1": "2026-03-09",
+    "date2": "2026-11-23"
+   },
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 359.77,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 48.6,
+   "sma200w": 142.19,
+   "dist_pct": 153.03,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 37,
+    "age_weeks": 4,
+    "low1": 238.0,
+    "low2": 244.77,
+    "rsi1": 72.6,
+    "rsi2": 40.9,
+    "date1": "2026-03-09",
+    "date2": "2026-11-23"
+   },
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 760.19,
+   "week_end": "2026-12-21",
+   "signals": [
+    "Verborgen bull.div"
+   ],
+   "rsi": 47.6,
+   "sma200w": 265.55,
+   "dist_pct": 186.27,
+   "divergence": {
+    "type": "verborgen",
+    "weeks_apart": 34,
+    "age_weeks": 4,
+    "low1": 311.49,
+    "low2": 548.13,
+    "rsi1": 58.0,
+    "rsi2": 41.2,
+    "date1": "2026-03-30",
+    "date2": "2026-11-23"
+   },
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "index": "S&P 500 + Nasdaq-100"
+  }
+ ],
+ "signals_intraweek": [
+  {
+   "close": 68.99,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 46.0,
+   "sma200w": 70.68,
+   "dist_pct": -2.4,
+   "divergence": null,
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "index": "S&P 500"
+  },
+  {
+   "close": 56.53,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 43.1,
+   "sma200w": 54.98,
+   "dist_pct": 2.82,
+   "divergence": null,
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "index": "S&P 500"
+  },
+  {
+   "close": 42.85,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 37.7,
+   "sma200w": 41.59,
+   "dist_pct": 3.03,
+   "divergence": null,
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "index": "S&P 500"
+  },
+  {
+   "close": 59.93,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 51.6,
+   "sma200w": 58.06,
+   "dist_pct": 3.22,
+   "divergence": null,
+   "ticker": "O",
+   "name": "Realty Income",
+   "index": "S&P 500"
+  },
+  {
+   "close": 279.62,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 42.0,
+   "sma200w": 291.11,
+   "dist_pct": -3.95,
+   "divergence": null,
+   "ticker": "CDNS",
+   "name": "Cadence Design Systems",
+   "index": "S&P 500 + Nasdaq-100"
+  },
+  {
+   "close": 18.45,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 53.2,
+   "sma200w": 19.29,
+   "dist_pct": -4.37,
+   "divergence": null,
+   "ticker": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "index": "S&P 500"
+  },
+  {
+   "close": 48.75,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 43.9,
+   "sma200w": 46.32,
+   "dist_pct": 5.24,
+   "divergence": null,
+   "ticker": "EQT",
+   "name": "EQT Corporation",
+   "index": "S&P 500"
+  },
+  {
+   "close": 12.75,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 50.4,
+   "sma200w": 12.05,
+   "dist_pct": 5.83,
+   "divergence": null,
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "index": "S&P 500"
+  },
+  {
+   "close": 425.73,
+   "week_end": "2026-12-21",
+   "signals": [
+    "200WMA-intraweek"
+   ],
+   "rsi": 48.4,
+   "sma200w": 481.98,
+   "dist_pct": -11.67,
+   "divergence": null,
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "index": "S&P 500 + Nasdaq-100"
+  }
+ ]
+}
