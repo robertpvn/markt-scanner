@@ -1,40 +1,39 @@
-Scan van 2026-12-19 op de weekchart (50/200).
+Scan van 2026-12-26 op de weekchart (50/200).
 
-**15 naderen een golden cross:**
+**13 naderen een golden cross:**
 
 | Ticker | Bedrijf | Index | Slot | MA50 | MA200 | Gat | Verwacht over | Koers staat |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| **EG** | Everest Group | S&P 500 | 389.61 | 361.8 | 361.94 | -0.0% | 0.1 wk | boven beide MA's |
-| **AWK** | American Water Works | S&P 500 | 153.86 | 135.63 | 135.74 | -0.1% | 0.3 wk | boven beide MA's |
-| **EIX** | Edison International | S&P 500 | 63.7 | 66.9 | 66.98 | -0.1% | 0.9 wk | onder beide MA's |
-| **DOC** | Healthpeak Properties | S&P 500 | 20.27 | 19.24 | 19.41 | -0.8% | 1.7 wk | boven beide MA's |
-| **IFF** | International Flavors & Fragrances | S&P 500 | 79.3 | 79.09 | 80.55 | -1.8% | 3.2 wk | boven MA50 |
-| **EXR** | Extra Space Storage | S&P 500 | 155.89 | 144.97 | 146.66 | -1.1% | 3.3 wk | boven beide MA's |
-| **BDX** | Becton Dickinson | S&P 500 | 207.93 | 172.76 | 177.4 | -2.6% | 4.1 wk | boven beide MA's |
-| **REGN** | Regeneron Pharmaceuticals | S&P 500 + Nasdaq-100 | 1029.9 | 774.05 | 788.97 | -1.9% | 4.6 wk | boven beide MA's |
-| **HUM** | Humana | S&P 500 | 431.75 | 324.93 | 347.22 | -6.4% | 6.0 wk | boven beide MA's |
-| **CNC** | Centene Corporation | S&P 500 | 62.35 | 56.65 | 60.34 | -6.1% | 6.3 wk | boven beide MA's |
-| **SJM** | J.M. Smucker Company (The) | S&P 500 | 125.51 | 114.06 | 118.87 | -4.0% | 6.9 wk | boven beide MA's |
-| **ZBRA** | Zebra Technologies | S&P 500 | 328.8 | 285.05 | 294.49 | -3.2% | 7.3 wk | boven beide MA's |
-| **KDP** | Keurig Dr Pepper | S&P 500 + Nasdaq-100 | 33.32 | 30.76 | 31.96 | -3.7% | 8.6 wk | boven beide MA's |
-| **PFE** | Pfizer | S&P 500 | 25.79 | 26.98 | 28.55 | -5.5% | 10.7 wk | onder beide MA's |
-| **PG** | Procter & Gamble | S&P 500 | 174.28 | 152.22 | 156.68 | -2.8% | 11.8 wk | boven beide MA's |
+| **DOC** | Healthpeak Properties | S&P 500 | 20.99 | 19.33 | 19.39 | -0.3% | 0.6 wk | boven beide MA's |
+| **EXR** | Extra Space Storage | S&P 500 | 159.13 | 145.37 | 146.65 | -0.9% | 2.4 wk | boven beide MA's |
+| **IFF** | International Flavors & Fragrances | S&P 500 | 78.81 | 79.29 | 80.47 | -1.5% | 2.7 wk | onder beide MA's |
+| **BDX** | Becton Dickinson | S&P 500 | 212.41 | 173.82 | 177.53 | -2.1% | 3.3 wk | boven beide MA's |
+| **REGN** | Regeneron Pharmaceuticals | S&P 500 + Nasdaq-100 | 1049.51 | 779.11 | 790.43 | -1.4% | 3.4 wk | boven beide MA's |
+| **HUM** | Humana | S&P 500 | 435.11 | 328.09 | 346.85 | -5.4% | 5.2 wk | boven beide MA's |
+| **SJM** | J.M. Smucker Company (The) | S&P 500 | 129.93 | 114.65 | 118.77 | -3.5% | 5.8 wk | boven beide MA's |
+| **CNC** | Centene Corporation | S&P 500 | 64.35 | 57.0 | 60.31 | -5.5% | 6.1 wk | boven beide MA's |
+| **ZBRA** | Zebra Technologies | S&P 500 | 325.92 | 286.38 | 294.66 | -2.8% | 6.6 wk | boven beide MA's |
+| **KDP** | Keurig Dr Pepper | S&P 500 + Nasdaq-100 | 33.41 | 30.87 | 31.94 | -3.4% | 8.1 wk | boven beide MA's |
+| **PG** | Procter & Gamble | S&P 500 | 176.49 | 152.92 | 156.86 | -2.5% | 9.6 wk | boven beide MA's |
+| **PFE** | Pfizer | S&P 500 | 26.71 | 27.0 | 28.48 | -5.2% | 11.0 wk | onder beide MA's |
+| **ADP** | Automatic Data Processing | S&P 500 + Nasdaq-100 | 317.59 | 252.4 | 260.65 | -3.2% | 12.7 wk | boven beide MA's |
 
-**12 net gekruist:**
+**13 net gekruist:**
 
 | Ticker | Bedrijf | Index | Slot | MA50 | MA200 | Gat | Gekruist | Koers staat |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| **BBY** | Best Buy | S&P 500 | 95.92 | 78.92 | 78.27 | +0.8% | 2 wk geleden | boven beide MA's |
-| **VEEV** | Veeva Systems | S&P 500 | 270.53 | 219.92 | 219.21 | +0.3% | 2 wk geleden | boven beide MA's |
-| **BIIB** | Biogen | S&P 500 | 298.74 | 211.22 | 204.98 | +3.0% | 3 wk geleden | boven beide MA's |
-| **CHD** | Church & Dwight | S&P 500 | 110.41 | 99.54 | 98.12 | +1.4% | 4 wk geleden | boven beide MA's |
-| **OXY** | Occidental Petroleum | S&P 500 | 50.14 | 55.48 | 54.43 | +1.9% | 4 wk geleden | onder beide MA's |
-| **DG** | Dollar General | S&P 500 | 141.21 | 127.97 | 125.59 | +1.9% | 5 wk geleden | boven beide MA's |
-| **TGT** | Target Corporation | S&P 500 | 166.83 | 138.23 | 131.6 | +5.0% | 5 wk geleden | boven beide MA's |
-| **WST** | West Pharmaceutical Services | S&P 500 | 376.83 | 322.09 | 315.52 | +2.1% | 5 wk geleden | boven beide MA's |
-| **MRNA** | Moderna | S&P 500 + Nasdaq-100 | 240.76 | 105.79 | 83.64 | +26.5% | 6 wk geleden | boven beide MA's |
-| **SWK** | Stanley Black & Decker | S&P 500 | 99.47 | 88.97 | 85.19 | +4.4% | 7 wk geleden | boven beide MA's |
-| **RVTY** | Revvity | S&P 500 | 158.05 | 117.51 | 110.36 | +6.5% | 8 wk geleden | boven beide MA's |
-| **SW** | Smurfit Westrock | S&P 500 | 38.15 | 43.18 | 42.55 | +1.5% | 8 wk geleden | onder beide MA's |
+| **AWK** | American Water Works | S&P 500 | 153.79 | 136.14 | 135.8 | +0.2% | 1 wk geleden | boven beide MA's |
+| **EG** | Everest Group | S&P 500 | 403.25 | 363.2 | 362.03 | +0.3% | 1 wk geleden | boven beide MA's |
+| **EIX** | Edison International | S&P 500 | 64.84 | 66.98 | 66.96 | +0.0% | 1 wk geleden | onder beide MA's |
+| **BBY** | Best Buy | S&P 500 | 92.65 | 79.36 | 78.31 | +1.3% | 3 wk geleden | boven beide MA's |
+| **VEEV** | Veeva Systems | S&P 500 | 274.38 | 220.61 | 219.76 | +0.4% | 3 wk geleden | boven beide MA's |
+| **BIIB** | Biogen | S&P 500 | 304.43 | 213.55 | 205.15 | +4.1% | 4 wk geleden | boven beide MA's |
+| **CHD** | Church & Dwight | S&P 500 | 110.75 | 100.04 | 98.26 | +1.8% | 5 wk geleden | boven beide MA's |
+| **OXY** | Occidental Petroleum | S&P 500 | 52.54 | 55.67 | 54.4 | +2.3% | 5 wk geleden | onder beide MA's |
+| **DG** | Dollar General | S&P 500 | 139.51 | 127.9 | 125.21 | +2.1% | 6 wk geleden | boven beide MA's |
+| **TGT** | Target Corporation | S&P 500 | 157.95 | 139.28 | 131.55 | +5.9% | 6 wk geleden | boven beide MA's |
+| **WST** | West Pharmaceutical Services | S&P 500 | 383.56 | 324.25 | 315.89 | +2.6% | 6 wk geleden | boven beide MA's |
+| **MRNA** | Moderna | S&P 500 + Nasdaq-100 | 250.86 | 110.12 | 84.2 | +30.8% | 7 wk geleden | boven beide MA's |
+| **SWK** | Stanley Black & Decker | S&P 500 | 102.17 | 89.37 | 85.27 | +4.8% | 8 wk geleden | boven beide MA's |
 
 _Geen beleggingsadvies._
